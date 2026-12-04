@@ -11,7 +11,6 @@ import { Route, Routes } from 'react-router-dom'
 function App() {
   return (
     <>
-    
       <Routes>
         <Route path='/' element={<Products />} />
         <Route path='/wishlist' element={<Wishlist />} />
